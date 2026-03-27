@@ -39,7 +39,7 @@ setup(
         'cryptography==3.4.7',
         'protobuf==3.17.2',
         'prometheus_client==0.7.1',
-        'ecdsa==0.13.3',
+        'ecdsa==0.19.2',
         'pyyaml==5.3.1',
         'docopt==0.6.2',
         'hachoir==3.1.2',
